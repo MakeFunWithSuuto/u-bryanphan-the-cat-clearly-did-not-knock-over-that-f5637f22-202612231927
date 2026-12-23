@@ -1,8 +1,8 @@
 # Never Touched It
 
-[![make.fun competition](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/competitions/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
-[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/MakeFunWithSuuto/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22-202612231927/rank.svg)](https://make.fun/competitions/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
-[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/MakeFunWithSuuto/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22-202612231927/reward.svg)](https://make.fun/competitions/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![make.fun competition](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/MakeFunWithSuuto/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22-202612231927/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/MakeFunWithSuuto/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22-202612231927/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
 ![A ginger cat whistles and looks away from a tipped "I love my cat" mug](cat_mug.jpg)
 
