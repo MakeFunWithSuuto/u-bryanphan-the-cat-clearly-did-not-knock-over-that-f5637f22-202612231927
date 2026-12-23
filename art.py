@@ -244,8 +244,8 @@ def face():
     # Up and away from the mug, which is down and to the right.
     gaze = (-19, -11)
     parts = [eye(296, 348, gaze), eye(444, 348, gaze)]
-    # High, easy arches: nothing on this conscience.
-    for d in ("M252 260 Q284 236 326 244", "M488 260 Q456 236 414 244"):
+    # Level, lifted arches. A raised inner end would read as worry, not innocence.
+    for d in ("M254 252 Q290 232 326 252", "M486 252 Q450 232 414 252"):
         parts.append(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="9" stroke-linecap="round"/>')
     # Muzzle and nose.
     parts.append(f'<ellipse cx="340" cy="450" rx="48" ry="36" fill="{CREAM}"/>')
